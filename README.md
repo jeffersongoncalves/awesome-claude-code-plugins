@@ -4,10 +4,11 @@
 
 > Skills and commands that extend **Claude Code** workflows.
 
-**1** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**2** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 | Plugin | Release | Stars |
 |:--|:--:|:--:|
+| [**Claude Code cg**](https://github.com/jeffersongoncalves/claude-code-cg) | — | — |
 | [**Claude Code Obsidian Notes**](https://github.com/jeffersongoncalves/claude-code-obsidian-notes) | `1.0.2` | ⭐ 1 |
 
 ---
