@@ -8,9 +8,9 @@
 
 | Plugin | Release | Stars |
 |:--|:--:|:--:|
-| [**Claude Code cg**](https://github.com/jeffersongoncalves/claude-code-cg) | — | — |
+| [**Claude Code cg**](https://github.com/jeffersongoncalves/claude-code-cg) | `0.1.0` | ⭐ 1 |
 | [**Claude Code Obsidian Notes**](https://github.com/jeffersongoncalves/claude-code-obsidian-notes) | `1.0.2` | ⭐ 1 |
 
 ---
 
-<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-29. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
+<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-30. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
